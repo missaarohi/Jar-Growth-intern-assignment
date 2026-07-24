@@ -2,7 +2,7 @@
 
 Data analysis and strategic write-up submitted for the Growth Intern role at Jar.
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 Jar-Growth-Intern-Assignment/
@@ -21,7 +21,7 @@ Jar-Growth-Intern-Assignment/
     └── part3_city_summary.csv
 ```
 
-## 📊 What's Inside
+## What's Inside
 
 **Question 1 — Sales Analysis** (Python / pandas)
 - **Part 1:** Merged `List of Orders` and `Order Details` on Order ID; computed total sales, average profit per order, and profit margin by category and sub-category. Identified Clothing as the top-margin category (8.03%) and Furniture as the weakest (1.81%, driven by loss-making Tables).
@@ -34,7 +34,7 @@ Five things the Jar app does well (low entry barrier, automation, trust-building
 **Question 3 — Product Exploration**
 A strategic write-up on new business opportunities Jar could pursue (diversified micro-SIPs, micro-insurance, gold-backed credit, jewellery marketplace expansion, embedded B2B auto-save) that build on its existing automation and trust with its user base.
 
-## 🛠️ Tech Used
+## Tech Used
 - Python (pandas, numpy) for data merging and analysis
 - Matplotlib for visualizations
 - Excel/openpyxl for reading source data
