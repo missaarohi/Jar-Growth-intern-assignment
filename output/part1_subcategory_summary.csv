@@ -1,0 +1,18 @@
+Category,Sub-Category,Total_Sales,Total_Profit,Order_Count,Profit_Margin_%
+Clothing,Saree,53511,352,210,0.66
+Clothing,Trousers,30039,2847,39,9.48
+Clothing,Stole,18546,2559,192,13.8
+Clothing,Hankerchief,14608,2098,198,14.36
+Clothing,Shirt,7555,1131,69,14.97
+Clothing,T-shirt,7382,1500,77,20.32
+Clothing,Kurti,3361,181,47,5.39
+Clothing,Leggings,2106,260,53,12.35
+Clothing,Skirt,1946,235,64,12.08
+Electronics,Printers,58252,5964,74,10.24
+Electronics,Phones,46119,2207,83,4.79
+Electronics,Electronic Games,39168,-1236,79,-3.16
+Electronics,Accessories,21728,3559,72,16.38
+Furniture,Bookcases,56861,4888,79,8.6
+Furniture,Chairs,34222,577,74,1.69
+Furniture,Tables,22614,-4011,17,-17.74
+Furniture,Furnishings,13484,844,73,6.26
