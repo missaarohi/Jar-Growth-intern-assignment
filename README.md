@@ -39,6 +39,6 @@ A strategic write-up on new business opportunities Jar could pursue (diversified
 - Matplotlib for visualizations
 - Excel/openpyxl for reading source data
 
-## 👤 Author
+## Author
 **Aarohi**
-B.Tech (CSE-AI), Pranveer Singh Institute of Technology
+B.Tech (CSE-AI), Dr A. P. J Abdul Kalam Technical University
